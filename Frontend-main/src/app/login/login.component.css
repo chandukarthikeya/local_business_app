@@ -1,0 +1,183 @@
+/* General container styling */
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Allow scrolling if needed */
+    background-color: #141414; /* Dark background */
+    color: #ffffff; /* White text for contrast */
+    padding: 20px;
+  }
+  
+  .login-container {
+    width: 400px;
+    padding: 40px 30px;
+    background: #222222; /* Netflix dark panel color */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+    border-radius: 6px; /* Slightly rounded for a modern look */
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    max-height: 100%; /* Prevents overflow */
+    overflow-y: auto; /* Adds scroll to login-container if the content is too long */
+  }
+  
+  .login-title {
+    font-size: 28px;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 24px;
+    font-weight: 700;
+  }
+  
+  /* Form styling */
+  .login-form .form-group {
+    margin-bottom: 20px;
+    
+  }
+
+  /* Placeholder color for the email input */
+#email::placeholder {
+    color: rgba(225, 80, 80, 0.7)  /* Light gray color for the placeholder text */
+  }
+  
+#password::placeholder {
+    color: rgba(225, 80, 80, 0.7)  /* Light gray color for the placeholder text */
+
+}  
+
+  .login-form label {
+    font-size: 13px;
+    color: #b3b3b3; /* Light gray for labels */
+    display: block;
+    margin-bottom: 8px;
+  }
+  
+  /* Custom dropdown styling */
+  .custom-dropdown {
+    appearance: none;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    background-color: #333333;
+    color: #ffffff;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+  }
+  
+  .custom-dropdown:focus {
+    outline: none;
+    border-color: #e50914; /* Netflix red for focus */
+    box-shadow: 0 0 4px rgba(229, 9, 20, 0.5);
+  }
+  
+  /* Input field styling */
+  .form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    background-color: #333333;
+    font-size: 14px;
+    color: #ffffff;
+    transition: border-color 0.3s ease;
+  }
+  
+  .form-control:focus {
+    outline: none;
+    border-color: #e50914;
+    box-shadow: 0 0 4px rgba(229, 9, 20, 0.5);
+  }
+  
+  /* Forgot password link styling */
+  .forgot-password .link {
+    font-size: 14px;
+    color: rgb(34, 113, 140);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .forgot-password .link:hover {
+    color: #ffffff;
+  }
+  
+  /* Login button styling */
+  .buttonng {
+    width: 100%;
+    padding: 12px;
+    background: #e50914; /* Netflix red */
+    color: #ffffff;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    text-transform: uppercase;
+  }
+  
+  .buttonng:hover {
+    background: #f40612; /* Slightly lighter red for hover */
+  }
+  
+  .btn-container {
+    margin-top: 20px;
+  }
+  
+  /* Error message styling */
+  .alert.alert-danger {
+    color: #e87c03; /* Netflix orange for warnings */
+    font-size: 14px;
+    padding: 10px 12px;
+    background-color: #333333;
+    border: 1px solid #e87c03;
+    border-radius: 4px;
+    margin-top: 10px;
+  }
+  
+  /* OR separator styling */
+  .or-separator {
+    text-align: center;
+    margin: 24px 0;
+    font-size: 14px;
+    color: #b3b3b3;
+    display: flex;
+    align-items: center;
+  }
+  
+  .or-separator span {
+    background-color: #222222;
+    padding: 0 10px;
+  }
+  
+  .or-separator::before,
+  .or-separator::after {
+    content: '';
+    flex-grow: 1;
+    height: 1px;
+    background-color: #444444;
+  }
+  
+  /* Sign up link styling */
+  .signup-link {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 15px;
+  }
+  
+  .signup-link .link {
+    color: rgb(20, 250, 20);
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .signup-link .link:hover {
+    color: #e50914; /* Highlight with red on hover */
+  }
+  
+  html, body {
+    height: 100%;
+    margin: 0;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    background-color: #141414; /* Dark background */
+  }
+

@@ -1,0 +1,450 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #2c3e50;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header Styles */
+.header {
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.alert {
+  background: #4a90e2;
+  padding: 8px 0;
+}
+
+.alert .container {
+  justify-content: center;
+}
+
+.alert-text {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.header-top {
+  padding: 15px 0;
+}
+
+.header-top .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Search Bar */
+.input-wrapper {
+  position: relative;
+  width: 40%;
+  min-width: 300px;
+}
+
+.search-field {
+  width: 100%;
+  padding: 12px 40px 12px 15px;
+  border: 2px solid #e1e8ed;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.search-field:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.search-submit {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+}
+
+/* Logo */
+.logo {
+  display: block;
+}
+
+.logoimage {
+  height: 66px;
+  width: auto;
+}
+
+/* Header Actions */
+.header-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.header-action-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #2c3e50;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.header-action-btn:hover {
+  color: #4a90e2;
+}
+
+/* Main Layout */
+.product-list-page {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 30px;
+  max-width: 1400px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Sidebar */
+.categories-sidebar {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.sidebar-title {
+  font-size: 18px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e1e8ed;
+}
+
+.sidebar-list {
+  list-style: none;
+}
+
+.sidebar-item {
+  margin-bottom: 8px;
+}
+
+.sidebar-link {
+  display: block;
+  padding: 10px 15px;
+  color: #2c3e50;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-link:hover {
+  background: #f5f7fa;
+  color: #4a90e2;
+}
+
+/* Main Content */
+.products-main {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-title {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+/* Price Filter */
+.price-filter {
+  margin-bottom: 30px;
+}
+
+.filter-label {
+  display: block;
+  margin-bottom: 10px;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.filter-select {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px 15px;
+  border: 2px solid #e1e8ed;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #2c3e50;
+  background: white;
+  cursor: pointer;
+}
+
+.filter-select:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+/* Products Grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-details {
+  padding: 15px;
+}
+
+.product-title {
+  font-size: 16px;
+  color: #2c3e50;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.product-description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.product-price {
+  font-size: 18px;
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+.no-products-message {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  background: #f5f7fa;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* Mobile Navigation */
+.nav-open-btn {
+  display: none;
+  flex-direction: column;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.line {
+  width: 25px;
+  height: 2px;
+  background: #2c3e50;
+  margin: 3px 0;
+  transition: all 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .product-list-page {
+    grid-template-columns: 1fr;
+  }
+
+  .categories-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-top .container {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-open-btn {
+    display: flex;
+  }
+
+  .input-wrapper {
+    order: 3;
+    width: 100%;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Utility Classes */
+.d-flex {
+  display: flex;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.justify-content-between {
+  justify-content: space-between;
+}
+
+/* Only showing the modified/added styles for brevity - keep all other styles the same */
+
+/* Sidebar - Updated text sizes */
+.sidebar-title {
+  font-size: 24px; /* Increased from 18px */
+  color: #2c3e50;
+  margin-bottom: 25px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e1e8ed;
+  font-weight: 600;
+}
+
+.sidebar-list {
+  list-style: none;
+}
+
+.sidebar-item {
+  margin-bottom: 12px; /* Increased from 8px for better spacing */
+}
+
+.sidebar-link {
+  display: block;
+  padding: 12px 18px; /* Increased padding */
+  color: #2c3e50;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  font-size: 18px; /* Increased from default */
+  font-weight: 500; /* Added medium font weight */
+}
+
+.sidebar-link:hover {
+  background: #f5f7fa;
+  color: #4a90e2;
+  transform: translateX(5px); /* Added subtle animation */
+}
+
+/* Product Card - Fixed image sizing */
+.product-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Ensure consistent height */
+}
+
+.product-image {
+  width: 100%;
+  height: 250px; /* Increased height */
+  object-fit: contain; /* Changed to contain to prevent image distortion */
+  background: #f8f9fa; /* Light background for images */
+  padding: 10px; /* Added padding around images */
+}
+
+.product-details {
+  padding: 20px; /* Increased padding */
+  flex-grow: 1; /* Allow details to fill remaining space */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-title {
+  font-size: 18px; /* Increased from 16px */
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.product-description {
+  font-size: 15px; /* Increased from 14px */
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  flex-grow: 1; /* Allow description to take available space */
+}
+
+.product-price {
+  font-size: 20px; /* Increased from 18px */
+  color: #ff6b6b;
+  font-weight: 600;
+  margin-top: auto; /* Push price to bottom */
+}
+
+/* Optional: Add a subtle border to separate image from details */
+.product-image {
+  border-bottom: 1px solid #e1e8ed;
+}
+
+/* Products Grid - Adjusted for better card sizing */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Increased minimum width */
+  gap: 25px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+  
+  .product-image {
+    height: 200px; /* Slightly smaller images on mobile */
+  }
+  
+  .sidebar-link {
+    font-size: 16px; /* Slightly smaller text on mobile */
+    padding: 10px 15px;
+  }
+}
